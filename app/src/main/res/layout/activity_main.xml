@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent"
+ android:background="#F3F4F8" fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:orientation="vertical" android:padding="20dp">
+<TextView android:id="@+id/heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:text="FLASHCARD QUIZ" android:textSize="26sp" android:textColor="#202124"
+ android:textStyle="bold" android:padding="8dp"/><TextView android:id="@+id/counter" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:text="Card 1" android:textSize="18sp" android:textColor="#202124"
+ android:textStyle="normal" android:padding="8dp"/><TextView android:id="@+id/question" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:text="Question appears here" android:textSize="23sp" android:textColor="#202124"
+ android:textStyle="bold" android:padding="8dp"/><TextView android:id="@+id/answer" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:text="" android:textSize="18sp" android:textColor="#202124"
+ android:textStyle="normal" android:padding="8dp"/><Button android:id="@+id/showAnswer" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Answer"/><Button android:id="@+id/previous" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Previous"/><Button android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Next"/><Button android:id="@+id/add" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add Flashcard"/><Button android:id="@+id/edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Edit Flashcard"/><Button android:id="@+id/delete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delete Flashcard"/>
+</LinearLayout></ScrollView>
